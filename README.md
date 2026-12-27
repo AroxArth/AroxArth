@@ -6,10 +6,10 @@
 
 <a href="https://aroxarth.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Developer;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+PHP+%C2%B7+.NET+%C2%B7+SQL;Production+apps%2C+integrations+and+deployments" alt="Software Developer: React, TypeScript, Node.js, PHP, .NET, SQL. Production apps, integrations and deployments."/></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-aroxarth.github.io-111111?style=for-the-badge&logo=astro&logoColor=FF5D01)](https://aroxarth.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jairo%20Aron%20Huam%C3%A1n-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aron-huaman/)
-[![GitHub](https://img.shields.io/badge/GitHub-AroxArth-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AroxArth)
-![Location](https://img.shields.io/badge/Lima-Peru-111111?style=for-the-badge&logo=googlemaps&logoColor=60A5FA)
+[![Portfolio](assets/badges/portfolio.en.svg)](https://aroxarth.github.io)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/aron-huaman/)
+[![GitHub](assets/badges/github.svg)](https://github.com/AroxArth)
+![Location](assets/badges/location.en.svg)
 
 </div>
 
@@ -75,8 +75,8 @@ More on the [portfolio](https://aroxarth.github.io).
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude%20Code-111111?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/MCP%20servers-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP servers"/>
+  <img src="assets/badges/claude-code.svg" alt="Claude Code"/>
+  <img src="assets/badges/mcp-servers.svg" alt="MCP servers"/>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e40af,50:132a5e,100:0b1430&height=110&section=footer" alt=""/>
