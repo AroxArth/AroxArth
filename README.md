@@ -7,7 +7,7 @@
 <a href="https://aroxarth.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Developer;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+PHP+%C2%B7+.NET+%C2%B7+SQL;Production+apps%2C+integrations+and+deployments" alt="Software Developer: React, TypeScript, Node.js, PHP, .NET, SQL. Production apps, integrations and deployments."/></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aroxarth.github.io-111111?style=for-the-badge&logo=astro&logoColor=FF5D01)](https://aroxarth.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jairo%20Aron%20Huam%C3%A1n-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jairo-aron-huaman-ayasta-a11a70352/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jairo%20Aron%20Huam%C3%A1n-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aron-huaman/)
 [![GitHub](https://img.shields.io/badge/GitHub-AroxArth-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AroxArth)
 ![Location](https://img.shields.io/badge/Lima-Peru-111111?style=for-the-badge&logo=googlemaps&logoColor=60A5FA)
 
