@@ -46,7 +46,7 @@ Uso herramientas de IA (Claude Code) como apoyo al desarrollo: explorar código,
 | Proyecto | Qué hace | Stack |
 |---|---|---|
 | 🎨 [**TattooView**](https://github.com/AroxArth/TattoView) | Editor 3D en el navegador que proyecta un diseño de tatuaje sobre un brazo real: tamaño real en cm, espejo, estirado, tono de piel, profundidad de tinta, exportación de foto y sesión. | React 19 · three.js · R3F · zustand |
-| 🎧 [**copiloto-llamada**](https://github.com/AroxArth/copiloto-llamada) | Copiloto de escritorio para llamadas: captura el audio del sistema, lo transcribe en local con la GPU, detecta preguntas y muestra una respuesta de IA en un overlay flotante. | Python · faster-whisper · PySide6 |
+| 🎧 [**CallAssist**](https://github.com/FICF0X/CallAssist) | Copiloto de escritorio para llamadas: captura el audio del sistema, lo transcribe en local con la GPU, detecta preguntas y muestra una respuesta de IA en un overlay flotante. Desarrollado con [@FICF0X](https://github.com/FICF0X). | Python · faster-whisper · PySide6 |
 | 🔊 [**NotiPay**](https://github.com/AroxArth/NotiPay) | Confirmación por voz, manos libres, de los pagos Yape recibidos, contra el fraude de pagos falsos. | Kotlin · Jetpack Compose · Room |
 | 📝 [**meet-matic**](https://github.com/AroxArth/meet-matic) | Transcripción de reuniones en tiempo real y 100% local, exportada a Markdown. | Python · faster-whisper · VAD |
 | ✨ [**Portafolio**](https://github.com/AroxArth/AroxArth.github.io) | Sitio personal con animaciones guiadas por scroll e interfaz liquid-glass. | Astro · React · GSAP · Tailwind |

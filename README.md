@@ -46,7 +46,7 @@ I use AI tools (Claude Code) as development support: exploring code, drafting an
 | Project | What it does | Stack |
 |---|---|---|
 | 🎨 [**TattooView**](https://github.com/AroxArth/TattoView) | In-browser 3D editor that projects a tattoo design onto a real arm mesh: real size in cm, mirror, stretch, skin tone, ink depth, photo and session export. | React 19 · three.js · R3F · zustand |
-| 🎧 [**copiloto-llamada**](https://github.com/AroxArth/copiloto-llamada) | Desktop copilot for calls: captures system audio, transcribes it locally on the GPU, detects questions and streams an AI answer into a floating overlay. | Python · faster-whisper · PySide6 |
+| 🎧 [**CallAssist**](https://github.com/FICF0X/CallAssist) | Desktop copilot for calls: captures system audio, transcribes it locally on the GPU, detects questions and streams an AI answer into a floating overlay. Built with [@FICF0X](https://github.com/FICF0X). | Python · faster-whisper · PySide6 |
 | 🔊 [**NotiPay**](https://github.com/AroxArth/NotiPay) | Hands-free voice confirmation of incoming Yape payments, against fake-payment fraud. | Kotlin · Jetpack Compose · Room |
 | 📝 [**meet-matic**](https://github.com/AroxArth/meet-matic) | Real-time, 100% local meeting transcription exported to Markdown. | Python · faster-whisper · VAD |
 | ✨ [**Portfolio**](https://github.com/AroxArth/AroxArth.github.io) | Personal site with scroll-driven animations and liquid-glass UI. | Astro · React · GSAP · Tailwind |
